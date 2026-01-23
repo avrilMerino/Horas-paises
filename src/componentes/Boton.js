@@ -1,0 +1,11 @@
+import '../index.css';
+
+function Boton ({texto, onClick}) {
+    return (
+        <button className="boton" onClick={onClick}>
+            {texto}
+        </button>
+    );
+}
+
+export default Boton;

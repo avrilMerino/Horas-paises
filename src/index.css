@@ -1,0 +1,74 @@
+body {
+  margin: 0;
+  background-color: pink;
+  font-family: Arial, sans-serif;
+  font-size: 25px;
+}
+h1 {
+  text-align: center; 
+  font-family: 'Times New Roman', Times, serif; 
+  font-weight:bold; 
+  font-size: 50px; 
+  color: #EBD758; 
+  text-shadow: -1px 0 #414D68, 0 1px #414D68, 1px 0 #414D68, 0 -1px #414D68, -2px 2px 0 #414D68, 2px 2px 0 #414D68, 1px 1px #414D68, 2px 2px #414D68, 3px 3px #414D68, 4px 4px #414D68, 5px 5px #414D68;
+}
+.hora {
+  text-align: center;
+  font-size: 60px;
+  margin: 20px 0;
+  color: #7b2cbf; /* morado intenso */
+  font-family: 'Trebuchet MS', sans-serif;
+  text-shadow:
+    2px 2px 0 #f1c40f,
+    4px 4px 0 #9d4edd;
+}
+
+.botones {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.botones {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.boton {
+  padding: 20px 32px;        /* más grandes */
+  font-size: 22px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  background: linear-gradient(135deg, #9d4edd, #7b2cbf);
+  color: #f1c40f;
+  font-weight: bold;
+  letter-spacing: 1px;
+  box-shadow: 0 8px 0 #5a189a;
+  transition: transform 0.1s, box-shadow 0.1s;
+}
+
+.boton:hover {
+  transform: translateY(3px);
+  box-shadow: 0 5px 0 #5a189a;
+}
+
+.boton:active {
+  transform: translateY(8px);
+  box-shadow: 0 0 0 #5a189a;
+}
+
+
+.info {
+  text-align: center;
+  font-size: 18px;
+  color: #5a189a;
+}
+.subtitulo {
+  text-align: center;
+  font-size: 22px;
+  color: #5a189a;
+}
